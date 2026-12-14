@@ -1,0 +1,6 @@
+{
+  "name": "Fix AI",
+  "description": "Плавающая кнопка Fix AI рядом с клавиатурой Android для мгновенного исправления всего набранного текста через Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

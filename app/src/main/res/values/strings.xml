@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fix AI</string>
+
+    <!-- Accessibility Service & Floating Keyboard Button -->
+    <string name="accessibility_service_label">Fix AI — кнопка у клавиатуры</string>
+    <string name="accessibility_service_description">Определяет появление клавиатуры и показывает полупрозрачную полоску на краю экрана — потяните её к центру, чтобы появилась кнопка Fix AI.</string>
+    <string name="floating_button_label">Fix AI</string>
+    <string name="floating_strip_cd">Полоска Fix AI — потяните к центру экрана</string>
+    <string name="floating_button_loading">ИИ…</string>
+    <string name="floating_button_done">Готово</string>
+    <string name="floating_button_error">Ошибка</string>
+    <string name="floating_no_input_field">Нажмите на поле ввода с текстом и попробуйте снова</string>
+    <string name="floating_empty_input_field">Поле ввода пустое — сначала наберите текст</string>
+    <string name="floating_password_blocked">Fix AI отключён в полях для пароля</string>
+    <string name="floating_copied_fallback">Текст исправлен и скопирован в буфер — вставьте его</string>
+
+    <!-- Navigation -->
+    <string name="nav_editor">Главная</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Header & Service Status -->
+    <string name="app_subtitle">Кнопка ИИ-корректуры рядом с клавиатурой</string>
+    <string name="service_status_active_title">Полоска у клавиатуры активна</string>
+    <string name="service_status_active_desc">При открытии клавиатуры на краю экрана появится полупрозрачная полоска — потяните её к центру, чтобы выехала кнопка Fix AI.</string>
+    <string name="service_status_inactive_title">Включите кнопку у клавиатуры</string>
+    <string name="service_status_inactive_desc">Чтобы на краю экрана при открытии клавиатуры появлялась полоска Fix AI, разрешите сервис в Специальных возможностях.</string>
+    <string name="service_enable_button">Включить в настройках</string>
+    <string name="service_settings_button">Открыть спец. возможности</string>
+    <string name="xiaomi_stability_toggle">Если разрешение сбрасывается (Xiaomi / HyperOS)</string>
+    <string name="xiaomi_stability_steps">Чтобы HyperOS/MIUI не отключал кнопку в фоне:\n1. Батарея → «Нет ограничений»\n2. Автозапуск в фоне → Вкл\n3. Для APK: О приложении → ⋮ → Разрешить ограниченные настройки</string>
+    <string name="xiaomi_autostart_button">Автозапуск</string>
+    <string name="xiaomi_battery_button">Батарея</string>
+    <string name="xiaomi_app_info_button">О приложении и права</string>
+
+    <!-- Hero & Guide -->
+    <string name="hero_badge">НА КРАЮ ЭКРАНА</string>
+    <string name="hero_title">Потяните полоску — исправьте текст</string>
+    <string name="hero_description">Откройте клавиатуру в Telegram, WhatsApp, заметках или браузере — потяните полупрозрачную полоску с края к центру экрана и нажмите кнопку со звёздочками.</string>
+    <string name="hero_banner_cd">Иллюстрация автоматического исправления текста Fix AI</string>
+
+    <string name="guide_step_1_title">1. Включите сервис</string>
+    <string name="guide_step_1_desc">Активируйте Fix AI в Специальных возможностях</string>
+    <string name="guide_step_2_title">2. Потяните полоску</string>
+    <string name="guide_step_2_desc">У клавиатуры появится полоска — потяните её к центру</string>
+    <string name="guide_step_3_title">3. Нажмите звёздочки</string>
+    <string name="guide_step_3_desc">Круглая кнопка исправит весь набранный текст</string>
+
+    <!-- Playground -->
+    <string name="playground_title">Проверка с клавиатурой</string>
+    <string name="playground_tip">Нажмите на поле ниже: с правого края появится полупрозрачная полоска — потяните её к центру экрана</string>
+    <string name="playground_hint">Наберите текст с опечатками и вытяните кнопку со звёздочками…</string>
+    <string name="playground_sample_default">привет! извени что долго неотвечал, завтра скину отчот по проекту в обед если успею норм?</string>
+    <string name="action_fix_all">Исправить всё</string>
+    <string name="action_open_keyboard">Открыть клавиатуру</string>
+    <string name="action_load_sample">Пример с ошибками</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_open_settings">Открыть настройки</string>
+    <string name="copied_snackbar">Текст скопирован</string>
+    <string name="fixed_snackbar">Текст исправлен на месте</string>
+    <string name="empty_text_warning">Введите текст для исправления</string>
+    <string name="missing_key_editor_banner">Gemini API key ещё не задан. Введите ключ в настройках, чтобы исправлять текст.</string>
+
+    <!-- API Key Settings -->
+    <string name="api_key_onboarding_banner">Для работы Fix AI требуется ваш собственный Gemini API key. Ключ хранится локально в EncryptedSharedPreferences и не передаётся третьим лицам.</string>
+    <string name="api_key_section_title">Gemini API key</string>
+    <string name="api_key_section_subtitle">Получите бесплатный ключ в Google AI Studio (aistudio.google.com)</string>
+    <string name="api_key_input_label">Введите Gemini API key</string>
+    <string name="api_key_input_placeholder">AIza...</string>
+    <string name="api_key_saved_status">Ключ сохранён в EncryptedSharedPreferences: %1$s</string>
+    <string name="api_key_not_saved_status">Ключ не задан</string>
+    <string name="api_key_save_button">Сохранить</string>
+    <string name="api_key_verify_button">Проверить ключ</string>
+    <string name="api_key_delete_button">Удалить ключ</string>
+    <string name="api_key_saved_toast">Ключ сохранён в защищённое хранилище</string>
+    <string name="api_key_deleted_toast">Ключ удалён из хранилища</string>
+    <string name="api_key_verify_success">Ключ действителен и сохранён (доступно моделей Gemini: %1$d)</string>
+    <string name="api_key_verify_empty">Введите Gemini API key для проверки</string>
+    <string name="api_key_show_cd">Показать ключ</string>
+    <string name="api_key_hide_cd">Скрыть ключ</string>
+
+    <!-- Model Selection -->
+    <string name="model_section_title">Модель Gemini</string>
+    <string name="model_section_subtitle">Доступные модели определяются по вашему ключу</string>
+    <string name="model_refresh_button">Обновить</string>
+    <string name="model_load_button">Определить модели</string>
+    <string name="model_empty_hint">Сохраните или проверьте ключ, чтобы увидеть доступные модели</string>
+    <string name="model_show_all">Показать все (%1$d)</string>
+    <string name="model_show_less">Свернуть</string>
+
+    <!-- Correction Modes -->
+    <string name="modes_section_title">Стиль исправления по умолчанию</string>
+    <string name="mode_grammar_title">Грамотно</string>
+    <string name="mode_grammar_desc">Исправляет орфографию, пунктуацию и опечатки, бережно сохраняя ваш смысл и тон</string>
+    <string name="mode_formal_title">Деловой</string>
+    <string name="mode_formal_desc">Вежливый и структурированный стиль для писем, отчётов и деловой переписки</string>
+    <string name="mode_concise_title">Короче</string>
+    <string name="mode_concise_desc">Убирает лишние слова и делает мысль чёткой и выразительной</string>
+    <string name="mode_friendly_title">Дружелюбно</string>
+    <string name="mode_friendly_desc">Лёгкий, естественный и тёплый тон для чатов и сообщений</string>
+
+    <!-- Settings -->
+    <string name="settings_behavior_title">Поведение кнопки «Fix AI»</string>
+    <string name="setting_accessibility_title">Сервис кнопки у клавиатуры</string>
+    <string name="setting_accessibility_active">Включено в Специальных возможностях</string>
+    <string name="setting_accessibility_inactive">Отключено — нажмите, чтобы включить</string>
+    <string name="setting_confirm_replace_title">Подтверждать замену в окне</string>
+    <string name="setting_confirm_replace_desc">Показывать всплывающее окно с оригиналом и исправленным текстом перед заменой</string>
+    <string name="setting_preserve_lang_title">Сохранять язык оригинала</string>
+    <string name="setting_preserve_lang_desc">Исправлять русский, английский и другие языки без перевода</string>
+    <string name="setting_custom_prompt_title">Дополнительное правило</string>
+    <string name="setting_custom_prompt_hint">Например: используй букву «ё», обращайся на «Вы»</string>
+
+    <!-- Confirmation Popup -->
+    <string name="confirm_popup_title">Предпросмотр исправления</string>
+    <string name="confirm_popup_original_label">Оригинальный текст</string>
+    <string name="confirm_popup_corrected_label">Исправленный текст</string>
+    <string name="confirm_popup_cancel">Отмена</string>
+    <string name="confirm_popup_apply">Подтвердить замену</string>
+    <string name="confirm_popup_close_cd">Закрыть окно</string>
+
+    <!-- History -->
+    <string name="history_section_title">Недавние исправления</string>
+    <string name="history_empty_title">Пока нет исправлений</string>
+    <string name="history_empty_desc">Откройте клавиатуру в тестовом поле или любом приложении и нажмите «Fix AI»</string>
+    <string name="history_clear">Очистить историю</string>
+
+    <!-- Errors -->
+    <string name="overlay_missing_key_error">Gemini API key не задан. Откройте настройки Fix AI и введите ключ.</string>
+    <string name="overlay_timeout_error">Превышено время ожидания Gemini. Попробуйте ещё раз.</string>
+    <string name="overlay_generic_error">Не удалось исправить текст. Проверьте подключение и повторите попытку.</string>
+</resources>
